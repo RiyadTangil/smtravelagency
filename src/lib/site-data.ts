@@ -30,7 +30,7 @@ export async function ensureSeeded() {
 
   try {
     // 1. Seed default Admin account
-    const adminEmail = (process.env.ADMIN_EMAIL || 'admin@bhabaghure.com.bd').toLowerCase();
+    const adminEmail = (process.env.ADMIN_EMAIL || 'admin@smtravel.com').toLowerCase();
     const adminPass = process.env.ADMIN_PASSWORD || 'Admin@2026';
     const existingAdmin = await AdminUserModel.findOne({ email: adminEmail });
     if (!existingAdmin) {

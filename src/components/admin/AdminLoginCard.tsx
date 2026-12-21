@@ -5,7 +5,7 @@ import { Button, InputField } from '@/components/ui';
 import { adminFetch, type AdminUser } from './admin-api';
 
 export function AdminLoginCard({ onSuccess }: { onSuccess: (u: AdminUser) => void }) {
-  const [email, setEmail] = useState('admin@bhabaghure.com.bd');
+  const [email, setEmail] = useState('admin@smtravel.com');
   const [password, setPassword] = useState('Admin@2026');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');

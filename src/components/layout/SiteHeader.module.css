@@ -1,0 +1,45 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid var(--color-hairline-soft);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-blue-deep);
+  backdrop-filter: blur(var(--blur-header));
+}
+
+.row {
+  margin-inline: auto;
+  display: flex;
+  height: var(--spacing-header-mobile);
+  max-width: var(--container-site);
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  padding-inline: var(--spacing-fluid-14-20);
+}
+
+@media (min-width: 768px) {
+  .row {
+    height: var(--spacing-header-row);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-fluid-12-24);
+  }
+}
+
+.avatarBadge {
+  display: flex;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: linear-gradient(135deg in srgb, var(--color-blue), var(--color-orange));
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--color-white);
+}

@@ -1,0 +1,65 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  background: rgba(3, 26, 64, 0.68);
+  padding: 1rem;
+  backdrop-filter: blur(6px);
+}
+
+.panel {
+  position: relative;
+  max-height: 92dvh;
+  width: 100%;
+  overflow-y: auto;
+  border-radius: var(--radius-22);
+  background: var(--color-white);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-modal);
+  animation: var(--animate-modal-in);
+}
+
+.sm {
+  max-width: var(--container-modal-sm);
+  padding: 1.5rem;
+}
+
+.md {
+  max-width: 580px;
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.lg {
+  max-width: var(--container-modal-md);
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+}
+
+.xl {
+  max-width: var(--container-modal-lg);
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+}
+
+.closeBtn {
+  display: flex;
+  width: 2.25rem;
+  height: 2.25rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid var(--color-hairline);
+  background: var(--color-paper-alt);
+  font-weight: 700;
+  color: var(--color-ink);
+  transition: all 0.15s ease;
+}
+
+.closeBtn:hover {
+  background: var(--color-orange-deep);
+  border-color: var(--color-orange-deep);
+  color: var(--color-white);
+}

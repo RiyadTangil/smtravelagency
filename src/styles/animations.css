@@ -1,0 +1,66 @@
+@theme {
+  --ease-lift: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --animate-modal-in: bh-rise-26 0.25s both;
+  --animate-reveal: bh-rise-20 0.6s both;
+  --animate-marquee: bh-marquee 28s linear infinite;
+  --animate-float: bh-float 3.6s ease-in-out infinite;
+  --animate-ring-spin: bh-spin 7s linear infinite;
+  --animate-soft-pulse: bh-soft-pulse 2.4s ease-out infinite;
+}
+
+@keyframes bh-rise-26 {
+  0% {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes bh-rise-20 {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes bh-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes bh-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes bh-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes bh-soft-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-orange) 55%, transparent);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 12px color-mix(in srgb, var(--color-orange) 0%, transparent);
+  }
+}

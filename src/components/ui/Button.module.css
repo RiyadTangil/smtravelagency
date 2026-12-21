@@ -1,0 +1,120 @@
+.btn {
+  display: inline-flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.2s var(--ease-lift);
+  text-decoration: none;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.cta,
+.primary {
+  background: linear-gradient(135deg in srgb, var(--color-orange-bright), var(--color-orange-deep));
+  color: var(--color-white);
+  box-shadow: var(--shadow-glow-orange);
+  border: 0;
+}
+
+.cta:hover:not(:disabled),
+.primary:hover:not(:disabled) {
+  background: linear-gradient(135deg in srgb, var(--color-orange-deep), var(--color-orange-bright));
+  color: var(--color-white);
+  transform: translateY(-1px);
+}
+
+.blue {
+  background: linear-gradient(135deg in srgb, var(--color-blue), var(--color-blue-deep));
+  color: var(--color-white);
+  border: 0;
+}
+
+.blue:hover:not(:disabled) {
+  background: var(--color-blue-deep);
+  color: var(--color-white);
+}
+
+.success {
+  background: linear-gradient(135deg in srgb, var(--color-green), var(--color-green-deep));
+  color: var(--color-white);
+  border: 0;
+}
+
+.outlineBlue {
+  border: 1.5px solid var(--color-blue);
+  background: transparent;
+  color: var(--color-blue);
+}
+
+.outlineBlue:hover:not(:disabled) {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.outlineInk {
+  border: 1px solid var(--color-input);
+  background: var(--color-white);
+  color: var(--color-ink);
+}
+
+.outlineInk:hover:not(:disabled) {
+  border-color: var(--color-orange);
+  color: var(--color-orange);
+}
+
+.outlineWhatsapp {
+  border: 1px solid var(--color-hairline);
+  background: var(--color-white);
+  color: var(--color-ink);
+}
+
+.outlineWhatsapp:hover:not(:disabled) {
+  border-color: var(--color-whatsapp);
+  color: var(--color-green-deep);
+}
+
+.ghostLight {
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  background: rgba(3, 26, 64, 0.42);
+  color: var(--color-white);
+}
+
+.ghostLight:hover:not(:disabled) {
+  border-color: var(--color-white);
+  background: rgba(3, 26, 64, 0.65);
+}
+
+.danger {
+  background: var(--color-red);
+  color: var(--color-white);
+  border: 0;
+}
+
+.xs {
+  padding: 0.35rem 0.75rem;
+  font-size: 12px;
+}
+
+.sm {
+  padding: 0.5rem 0.95rem;
+  font-size: 13px;
+}
+
+.md {
+  padding: 0.65rem 1.2rem;
+  font-size: 14px;
+}
+
+.lg {
+  padding: 0.85rem 1.6rem;
+  font-size: 15px;
+}

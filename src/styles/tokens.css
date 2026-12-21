@@ -1,0 +1,160 @@
+@theme {
+  /* Core Brand & Surface Colors (Edit here to white-label for any client) */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-ink: #14213d;
+  --color-ink-deep: #0f1e3a;
+  --color-ink-soft: #4a5a78;
+  --color-ink-body: #25324d;
+  --color-ink-muted: #515d75;
+  --color-paper: #fbf7f1;
+  --color-paper-alt: #f7f2ea;
+  --color-paper-soft: #fdfbf8;
+  --color-hairline: #eae3d8;
+  --color-hairline-soft: #ede5d9;
+  --color-hairline-hover: #dcd2c2;
+  --color-hairline-faint: #f2ede4;
+  --color-input: #dbd2c4;
+  --color-muted: #5c6478;
+  --color-muted-label: #6b7488;
+
+  /* Primary Blue Palette */
+  --color-blue: #0b5ed7;
+  --color-blue-deep: #0357c9;
+  --color-blue-tint: #e3f2ff;
+  --color-blue-wash: #f4f8ff;
+  --color-blue-ink: #04347f;
+  --color-blue-abyss: #063e8f;
+  --color-navy-mid: #123166;
+  --color-navy-abyss: #031f4f;
+  --color-on-navy: #9fb3d4;
+  --color-on-navy-soft: #93a4c4;
+  --color-scrim: #031a40;
+
+  /* Accent Orange Palette */
+  --color-orange: #f26a1b;
+  --color-orange-bright: #ff7a1f;
+  --color-orange-deep: #f0500f;
+  --color-orange-press: #d95a10;
+  --color-orange-soft: #ffb067;
+  --color-orange-light: #ffb380;
+  --color-orange-glow: #ffd1b3;
+  --color-orange-ink: #9a3412;
+  --color-orange-tint: #fff1e6;
+  --color-orange-line: #f3d9cb;
+  --color-orange-panel: #fef6f2;
+  --color-orange-wash: #fff3e8;
+  --color-rust: #7a2e0c;
+
+  /* Status & Social Colors */
+  --color-green: #12a150;
+  --color-green-deep: #0e8a44;
+  --color-green-soft: #7ee2a8;
+  --color-green-tint: #e6f7ec;
+  --color-green-line: #bfe8ce;
+  --color-green-panel: #f5fbf7;
+  --color-green-panel-line: #cfe9d9;
+  --color-green-wash: #f7fcf9;
+  --color-red: #b91c1c;
+  --color-danger: #b91c1c;
+  --color-red-tint: #fee2e2;
+  --color-red-line: #fca5a5;
+  --color-error-bg: #fee2e2;
+  --color-error-ink: #991b1b;
+  --color-success-bg: #e6f7ec;
+  --color-success-ink: #0e8a44;
+  --color-amber: #c2410c;
+  --color-purple: #7c3aed;
+  --color-purple-tint: #f3e8ff;
+  --color-slate-tint: #f1f3f7;
+  --color-image-placeholder: #efe9df;
+  --color-row-alt: #fbfcfe;
+  --color-chevron: #c9cfdb;
+  --color-portal-line: #e1e7f2;
+  --color-portal-input: #cfd8e8;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-deep: #1da851;
+  --color-facebook: #1877f2;
+  --color-youtube: #ff0033;
+
+  /* Border Radii */
+  --radius-2: 2px;
+  --radius-3: 3px;
+  --radius-4: 4px;
+  --radius-5: 5px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-9: 9px;
+  --radius-10: 10px;
+  --radius-11: 11px;
+  --radius-12: 12px;
+  --radius-13: 13px;
+  --radius-14: 14px;
+  --radius-16: 16px;
+  --radius-18: 18px;
+  --radius-20: 20px;
+  --radius-22: 22px;
+  --radius-24: 24px;
+  --radius-pill: 999px;
+  --radius-fluid: clamp(14px, 4vw, 22px);
+
+  /* Layout Containers & Fluid Spacing */
+  --container-site: 1200px;
+  --container-portal: 1080px;
+  --container-narrow: 900px;
+  --container-modal-lg: 880px;
+  --container-modal-md: 820px;
+  --container-modal-sm: 430px;
+  --spacing-section-y: clamp(44px, 6vw, 72px);
+  --spacing-section-x: clamp(16px, 4vw, 20px);
+  --spacing-hero-x: clamp(16px, 5vw, 24px);
+  --spacing-hero-min: min(72vh, 620px);
+  --spacing-header: 73px;
+  --spacing-header-mobile: 120px;
+  --spacing-header-row: 72px;
+  --spacing-card-photo: 206px;
+  --spacing-logo-header: clamp(40px, 8.5vw, 54px);
+  --spacing-logo-footer: 38px;
+  --spacing-fluid-9-12: clamp(9px, 2.4vw, 12px);
+  --spacing-fluid-10-18: clamp(10px, 3vw, 18px);
+  --spacing-fluid-10-26: clamp(10px, 2.2vw, 26px);
+  --spacing-fluid-12-18: clamp(12px, 3vw, 18px);
+  --spacing-fluid-12-24: clamp(12px, 2.5vw, 24px);
+  --spacing-fluid-12-28: clamp(12px, 3vw, 28px);
+  --spacing-fluid-14-20: clamp(14px, 4vw, 20px);
+  --spacing-fluid-16-22: clamp(16px, 3vw, 22px);
+  --spacing-fluid-16-24: clamp(16px, 3vw, 24px);
+  --spacing-fluid-18-26: clamp(18px, 4vw, 26px);
+  --spacing-fluid-18-28: clamp(18px, 4vw, 28px);
+  --spacing-fluid-20-28: clamp(20px, 4vw, 28px);
+  --spacing-fluid-20-30: clamp(20px, 3.5vw, 30px);
+  --spacing-fluid-20-32: clamp(20px, 3vw, 32px);
+  --spacing-fluid-22-28: clamp(22px, 4vw, 28px);
+  --spacing-fluid-22-34: clamp(22px, 4vw, 34px);
+  --spacing-fluid-26-38: clamp(26px, 4vw, 38px);
+  --spacing-fluid-28-40: clamp(28px, 4vw, 40px);
+  --spacing-fluid-28-44: clamp(28px, 5vw, 44px);
+  --spacing-fluid-32-56: clamp(32px, 6vw, 56px);
+  --spacing-fluid-72-110: clamp(72px, 14vw, 110px);
+
+  /* Shadows & Blurs */
+  --blur-header: 10px;
+  --blur-modal: 6px;
+  --drop-shadow-hero: 0 2px 18px #031a4099;
+  --shadow-card: 0 1px 2px #14213d0d, 0 24px 48px -20px #14213d4d;
+  --shadow-card-hover: 0 4px 12px #14213d14, 0 28px 56px -18px #14213d66;
+  --shadow-card-soft: 0 1px 2px #14213d0d, 0 18px 40px -24px #14213d47;
+  --shadow-card-sm: 0 1px 2px #14213d0d, 0 12px 28px -16px #14213d3d;
+  --shadow-cta: 0 10px 22px -8px #f0500f99;
+  --shadow-orange: 0 8px 20px #f26a1b59;
+  --shadow-glow-orange: 0 8px 20px #f26a1b59;
+  --shadow-glow-orange-soft: 0 8px 20px #f26a1b4d;
+  --shadow-hairline: 0 1px 3px #14213d1f;
+  --shadow-knob: 0 1px 2px #14213d29;
+  --shadow-modal: 0 4px 10px #14213d1a, 0 40px 80px -28px #14213d80;
+  --shadow-panel: 0 2px 6px #14213d14, 0 28px 60px -24px #14213d73;
+  --shadow-raised: 0 1px 3px #14213d1a, 0 10px 24px -10px #14213d59;
+  --shadow-whatsapp: 0 10px 26px #25d36673;
+  --shadow-chat: 0 10px 26px #0b5ed773;
+  --shadow-float: 0 8px 20px #031f4f4d;
+}

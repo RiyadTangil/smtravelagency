@@ -3,9 +3,12 @@ node_modules/
 out/
 dist/
 build/
+storage/private/
+public/uploads/
 
 .env*
 !.env.example
 
+tsconfig.tsbuildinfo
 *.log
 .DS_Store
